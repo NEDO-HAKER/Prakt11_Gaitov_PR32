@@ -1,0 +1,3 @@
+﻿  Prakt11_Gaitov_PR32.cpp
+C:\Users\Алена\source\repos\Prakt11_Gaitov_PR32\Prakt11_Gaitov_PR32\Prakt11_Gaitov_PR32.cpp(113,15): warning C4244: аргумент: преобразование "time_t" в "unsigned int", возможна потеря данных
+  Prakt11_Gaitov_PR32.vcxproj -> C:\Users\Алена\source\repos\Prakt11_Gaitov_PR32\x64\Debug\Prakt11_Gaitov_PR32.exe

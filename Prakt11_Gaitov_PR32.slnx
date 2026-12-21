@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Prakt11_Gaitov_PR32/Prakt11_Gaitov_PR32.vcxproj" />
+</Solution>
